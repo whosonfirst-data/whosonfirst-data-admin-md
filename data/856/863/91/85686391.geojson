@@ -34,20 +34,8 @@
     "name:fra_x_preferred":[
         "Municipalit\u00e9 de Chi\u0219in\u0103u"
     ],
-    "name:heb_x_preferred":[
-        "\u05d7\u05d9\u05e0\u05d5\u05da \u05d1\u05de\u05d5\u05dc\u05d3\u05d5\u05d1\u05d4"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30e2\u30eb\u30c9\u30d0\u306e\u6559\u80b2"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d2e\u0d4b\u0d7e\u0d26\u0d4b\u0d35\u0d3e\u0d2f\u0d3f\u0d32\u0d46 \u0d35\u0d3f\u0d26\u0d4d\u0d2f\u0d3e\u0d2d\u0d4d\u0d2f\u0d3e\u0d38\u0d02"
-    ],
     "name:rom_x_preferred":[
         "Chi\u0219in\u0103u"
-    ],
-    "name:ron_x_preferred":[
-        "Educa\u021bia \u00een Republica Moldova"
     ],
     "name:ron_x_variant":[
         "Municipiul Chi\u015fin\u0103u",
@@ -160,7 +148,7 @@
         "iso:id":"MD-CU",
         "qs:local_id":"35",
         "unlc:id":"MD-CU",
-        "wd:id":"Q5341085"
+        "wd:id":"Q17176229"
     },
     "wof:concordances_official":"qs:local_id",
     "wof:concordances_official_alt":[
@@ -182,7 +170,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1695884755,
+    "wof:lastmodified":1796136281,
     "wof:name":"mun.Chi\u015fin\u0103u",
     "wof:parent_id":85633287,
     "wof:placetype":"region",
